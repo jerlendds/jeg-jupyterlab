@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1280" height="640" viewBox="0 0 1280 640" font-family="DejaVu Sans, sans-serif">
+<title>JupyterLab for Jeg</title>
+<desc>Three dark panels show Python environment setup, the Jeg launcher and a new Python notebook.</desc>
+<defs>
+ <radialGradient id="sky" cx=".48" cy=".08" r=".93">
+  <stop stop-color="#fff2c8"/><stop offset=".42" stop-color="#ffcf84"/><stop offset=".76" stop-color="#f58952"/><stop offset="1" stop-color="#b43d4a"/>
+ </radialGradient>
+ <pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.15" fill="#9c4534" opacity=".32"/></pattern>
+ <filter id="shadow" x="-40%" y="-40%" width="180%" height="190%">
+  <feGaussianBlur stdDeviation="17"/>
+ </filter>
+ <path id="wave" d="M-50 105 Q105 55 167 170 T492 315 T921 201 T1320 111" fill="none" stroke="#fff7db" stroke-width="1.6"/>
+ <g id="frame">
+  <rect x="-8" y="13" width="496" height="560" rx="26" fill="#321525" opacity=".52" filter="url(#shadow)"/>
+  <rect width="480" height="560" rx="18" fill="#0e131a" stroke="#343c47" stroke-width="2"/>
+  <path d="M1 46V18Q1 1 18 1H462Q479 1 479 18V46Z" fill="#090d13"/>
+  <g fill="#f5ae40"><circle cx="25" cy="24" r="8.5" fill="none" stroke="#f5ae40" stroke-width="1.7"/><circle cx="25" cy="24" r="5.5"/></g>
+  <text x="43" y="30" font-weight="bold" font-size="16">JupyterLab</text>
+  <g fill="#68798a"><circle cx="416" cy="23" r="4"/><circle cx="433" cy="23" r="4"/><circle cx="450" cy="23" r="4"/></g>
+ </g>
+ <rect id="tile" width="116" height="84" rx="7" fill="#111820" stroke="#26303c"/>
+</defs>
+<rect width="1280" height="640" fill="url(#sky)"/>
+<rect width="1280" height="640" fill="url(#dots)"/>
+<g opacity=".67">
+ <use xlink:href="#wave"/><use xlink:href="#wave" y="10"/><use xlink:href="#wave" y="21"/>
+ <use xlink:href="#wave" y="34"/><use xlink:href="#wave" y="49"/><use xlink:href="#wave" y="66"/>
+ <use xlink:href="#wave" y="86"/><use xlink:href="#wave" y="109"/><use xlink:href="#wave" y="136"/>
+</g>
+<g fill="#151820" text-anchor="middle">
+ <text x="640" y="133" font-size="91" font-weight="bold" letter-spacing="-5">JupyterLab</text>
+ <text x="640" y="179" font-size="22" letter-spacing="4" font-weight="bold">PYTHON NOTEBOOKS FOR JEG</text>
+</g>
+<g fill="#dce1ea" font-size="16">
+ <g transform="translate(42 304) rotate(-9)">
+  <use xlink:href="#frame"/>
+  <rect x="21" y="76" width="405" height="263" rx="9" fill="#111820" stroke="#232c37"/>
+  <text x="42" y="118" fill="#e4b961" font-weight="bold" font-size="13">◉   JUPYTERLAB   /   JEG</text>
+  <text x="42" y="158" font-size="20" font-weight="bold">Choose your Python</text>
+  <text x="42" y="183" font-size="20" font-weight="bold">environment</text>
+  <text x="42" y="216" fill="#93aac3" font-size="14">Project interpreter</text>
+  <text x="42" y="247" font-family="monospace">./.venv/bin/python</text>
+  <rect x="42" y="270" width="128" height="37" rx="4" fill="#deb66c"/>
+  <text x="56" y="294" font-size="15" fill="#16181c">Start Python</text>
+  <text x="183" y="294" font-size="13">Continue offline</text>
+ </g>
+ <g transform="translate(765 231) rotate(9)">
+  <use xlink:href="#frame"/>
+  <rect x="90" y="5" width="310" height="36" fill="#090d13"/>
+  <text x="145" y="29" font-size="14">Launcher    View    Kernel    History</text>
+  <rect y="46" width="480" height="46" fill="#171e26"/>
+  <rect x="140" y="50" width="174" height="37" rx="4" fill="#deb66c"/>
+  <text x="156" y="74" fill="#17191d">Untitled-1.ipynb •</text>
+  <text x="330" y="74">+ Launcher</text>
+  <rect y="92" width="480" height="46" fill="#090d13"/>
+  <text x="147" y="120" font-size="14">+ Code    + Markdown</text>
+  <rect x="312" y="97" width="72" height="35" rx="4" fill="#deb66c"/>
+  <text x="323" y="120" fill="#14171d" font-size="15">▶ Run</text>
+  <text x="395" y="120" font-size="14">Run all</text>
+  <rect x="158" y="159" width="5" height="123" fill="#deb66c"/>
+  <rect x="175" y="159" width="58" height="34" rx="4" fill="#deb66c"/>
+  <text x="185" y="182" fill="#15181d">In [ ]</text>
+  <text x="245" y="182" fill="#91abc7">Python</text>
+  <text x="348" y="182">↑   ↓   Delete</text>
+  <rect x="175" y="204" width="286" height="30" fill="#161e27"/>
+  <text x="204" y="225" fill="#deb66c">1</text>
+  <path d="M236 208v21" stroke="#f4d79f" stroke-width="2"/>
+ </g>
+ <g transform="translate(400 222)">
+  <use xlink:href="#frame"/>
+  <text x="164" y="29" font-size="14">Launcher    View    Kernel    History</text>
+  <rect y="46" width="480" height="40" fill="#181f28"/>
+  <rect x="1" y="46" width="140" height="316" fill="#111820"/>
+  <rect x="36" y="46" width="1" height="316" fill="#26303c"/>
+  <rect x="3" y="51" width="30" height="30" rx="4" fill="#deb66c"/>
+  <text x="10" y="71" fill="#17191d">▤</text>
+  <text x="11" y="111" fill="#94aec7">☷</text>
+  <text x="10" y="150" fill="#94aec7">ƒx</text>
+  <text x="47" y="72" font-weight="bold">Files</text>
+  <text x="112" y="72" fill="#deb66c">+</text>
+  <text x="47" y="110" font-size="13" fill="#92acc5">/  Project</text>
+  <rect x="146" y="50" width="121" height="32" rx="4" fill="#deb66c"/>
+  <text x="158" y="72" fill="#151820">+ Launcher</text>
+  <text x="313" y="71" font-size="14" fill="#92acc5">.venv/bin/python</text>
+  <text x="176" y="121" font-size="18"><tspan fill="#ffac3c">▣</tspan>  Notebook</text>
+  <text x="176" y="258" font-size="18"><tspan fill="#e4b961">›_</tspan>  Console</text>
+  <path stroke="#283039" d="M176 132H440M176 268H440"/>
+  <use xlink:href="#tile" x="176" y="143"/><use xlink:href="#tile" x="310" y="143"/>
+  <use xlink:href="#tile" x="176" y="277"/><use xlink:href="#tile" x="310" y="277"/>
+  <g text-anchor="middle" font-size="14">
+   <text x="234" y="185" font-weight="bold" fill="#e4b961" font-size="32">Py</text>
+   <g stroke="#8edaa3" stroke-width="4"><path d="M356 185V173M364 185V160M372 185V166M380 185V156"/></g>
+   <text x="234" y="212">Python 3</text><text x="368" y="212">Analysis</text>
+   <text x="234" y="317" fill="#e4b961" font-weight="bold" font-size="27">&gt;&gt;&gt;</text><text x="368" y="317" font-size="27">$_</text>
+   <text x="234" y="347">Python console</text><text x="368" y="347">Terminal</text>
+  </g>
+  <rect y="365" width="480" height="53" fill="#090d13"/>
+  <text x="20" y="393" font-family="monospace" font-size="14"><tspan fill="#deb66c">●</tspan>  Notebook Python</text>
+ </g>
+</g>
+</svg>

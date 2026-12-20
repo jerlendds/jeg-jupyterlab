@@ -1,8 +1,6 @@
 {
-  "name": "Jeg community mod template",
-  "description": "The community mod template for the jeg editor.",
-  "permissions": [],
-  "commands": [
-    { "title": "Mod Template: Open in Split", "surface": "split" }
-  ]
+  "name": "JupyterLab",
+  "description": "Python notebooks, execution history and code gathering in Jeg",
+  "permissions": ["settings.read", "files.read", "files.write", "terminal.open"],
+  "commands": [{"title": "Open JupyterLab", "surface": "tab"}]
 }
