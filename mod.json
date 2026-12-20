@@ -1,0 +1,8 @@
+{
+  "name": "Jeg community mod template",
+  "description": "The community mod template for the jeg editor.",
+  "permissions": [],
+  "commands": [
+    { "title": "Mod Template: Open in Split", "surface": "split" }
+  ]
+}
